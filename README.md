@@ -136,6 +136,7 @@ Never fade away from the source code.
 
 | | build | what it does | |
 |:-:|---|---|:-:|
+| 💉 | **[Prompt Injection Arena](https://darkoes.github.io/prompt-injection-arena/)** | Eight simulated AI guardians — override, jailbreak, prompt leak, filter evasion, indirect injection | `ai` `cyber` |
 | 🎮 | **[Breach Protocol](https://darkoes.github.io/breach-protocol/)** | Cyberpunk hacking minigame — code matrix, buffer, daemons, trace timer | `web` `cyber` |
 | 🧊 | **[ICE Password Analyzer](https://darkoes.github.io/ice-password-analyzer/)** | Offline password strength: entropy, crack times, attack patterns | `cyber` |
 | 🎣 | **[Phishing URL Scanner](https://darkoes.github.io/phishing-url-scanner/)** | Lookalike domains, homoglyphs, `@` trick, risky TLDs — risk score | `cyber` |
