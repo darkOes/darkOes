@@ -25,6 +25,9 @@
   <a href="https://darkoes.github.io/terminal/">
     <img src="https://img.shields.io/badge/%5B%20JACK%20IN%20%5D-OPEN%20THE%20TERMINAL%20%E2%96%B8-FCEE0A?style=for-the-badge&labelColor=0d0d0d" alt="JACK IN" height="38" />
   </a>
+  <a href="https://www.linkedin.com/in/patryk-mituta-701885220/">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT%20%E2%96%B8-FF2A6D?style=for-the-badge&labelColor=0d0d0d" alt="LINKEDIN" height="38" />
+  </a>
 </p>
 
 <p align="center">
@@ -36,25 +39,55 @@
 
 ---
 
-## ⚡ `NIGHT_CITY / neural_link.py`
+I build neural systems and security tools, and I ship them as things you can open in a browser.
+Right now: AI that keeps young people safe online — turning data into possibilities, not into traps.
 
-```python
-class Netrunner:
-    role = "AI Engineer"
-    location = "Night City"
-    passion = ["AI", "ML", "Neural Networks"]
+---
 
-    def rewrite_fate(self):
-        david.alive = True
-        rebecca.alive = True
-        lucy.happy = True
-        adam_smasher.terminate()
-        return "Never Fade Away 🌙"
+## 🛰️ `> ls ~/builds` — live demos
 
+> ### ★ [TEƎN](https://www.te3n.life/pl) — `live product`
+> Decoding the digital world for teens, parents and teachers: slang decoder, training for spotting fakes & AI personas, expert support.
+> **[→ te3n.life](https://www.te3n.life/pl)**
 
-if __name__ == "__main__":
-    print(Netrunner().rewrite_fate())
-```
+| | build | what it does | |
+|:-:|---|---|:-:|
+| 💉 | **[Prompt Injection Arena](https://darkoes.github.io/prompt-injection-arena/)** | Eight simulated AI guardians — override, jailbreak, prompt leak, filter evasion, indirect injection | `ai` `cyber` |
+| 🎮 | **[Breach Protocol](https://darkoes.github.io/breach-protocol/)** | Cyberpunk hacking minigame — code matrix, buffer, daemons, trace timer | `web` `cyber` |
+| 🧊 | **[ICE Password Analyzer](https://darkoes.github.io/ice-password-analyzer/)** | Offline password strength: entropy, crack times, attack patterns | `cyber` |
+| 🎣 | **[Phishing URL Scanner](https://darkoes.github.io/phishing-url-scanner/)** | Lookalike domains, homoglyphs, `@` trick, risky TLDs — risk score | `cyber` |
+| 🧠 | **[Neural Net Playground](https://darkoes.github.io/neural-net-playground/)** | Live-training neural net, backprop + Adam from scratch | `ai` `ml` |
+
+---
+
+## 🧠 `> cyberware --installed`
+
+| what | where you can see it |
+|---|---|
+| Neural nets from scratch — backprop, Adam, live training | [Neural Net Playground](https://darkoes.github.io/neural-net-playground/) |
+| LLM security — prompt injection, jailbreaks, filter evasion | [Prompt Injection Arena](https://darkoes.github.io/prompt-injection-arena/) |
+| Security heuristics — phishing links, password entropy and crack times | [Phishing URL Scanner](https://darkoes.github.io/phishing-url-scanner/) · [ICE Password Analyzer](https://darkoes.github.io/ice-password-analyzer/) |
+| AI product for online safety | [TEƎN](https://www.te3n.life/pl) |
+| Dependency-free web — vanilla JS, Canvas, SVG | everything above, plus [the terminal](https://darkoes.github.io/terminal/) |
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=FCEE0A" />
+  <img src="https://img.shields.io/badge/PyTorch-0d0d0d?style=for-the-badge&logo=pytorch&logoColor=FCEE0A" />
+  <img src="https://img.shields.io/badge/TensorFlow-0d0d0d?style=for-the-badge&logo=tensorflow&logoColor=FCEE0A" />
+  <img src="https://img.shields.io/badge/scikit--learn-0d0d0d?style=for-the-badge&logo=scikitlearn&logoColor=FCEE0A" />
+  <img src="https://img.shields.io/badge/HuggingFace-0d0d0d?style=for-the-badge&logo=huggingface&logoColor=FCEE0A" />
+  <img src="https://img.shields.io/badge/Docker-0d0d0d?style=for-the-badge&logo=docker&logoColor=FCEE0A" />
+  <img src="https://img.shields.io/badge/Linux-0d0d0d?style=for-the-badge&logo=linux&logoColor=FCEE0A" />
+  <img src="https://img.shields.io/badge/Git-0d0d0d?style=for-the-badge&logo=git&logoColor=FCEE0A" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/OWASP-0d0d0d?style=for-the-badge&logo=owasp&logoColor=FF2A6D" />
+  <img src="https://img.shields.io/badge/Kali%20Linux-0d0d0d?style=for-the-badge&logo=kalilinux&logoColor=FF2A6D" />
+  <img src="https://img.shields.io/badge/Wireshark-0d0d0d?style=for-the-badge&logo=wireshark&logoColor=FF2A6D" />
+  <img src="https://img.shields.io/badge/HTML5-0d0d0d?style=for-the-badge&logo=html5&logoColor=00F0FF" />
+  <img src="https://img.shields.io/badge/CSS3-0d0d0d?style=for-the-badge&logo=css&logoColor=00F0FF" />
+  <img src="https://img.shields.io/badge/JavaScript-0d0d0d?style=for-the-badge&logo=javascript&logoColor=00F0FF" />
+</p>
 
 ---
 
@@ -69,24 +102,6 @@ role:     AI & ML Netrunner
 location: Earth // Cyberspace
 status:   SYSTEM ONLINE
 motto:    "0+2=1 — different inputs, same intelligence."
-```
-
-</details>
-
-<details>
-<summary><code>$ skills --installed</code></summary>
-
-```text
-Python      ███████████████████░  95%
-LLMs        ██████████████████░░  90%
-Agents      █████████████████░░░  88%
-PyTorch     █████████████████░░░  85%
-RAG         █████████████████░░░  85%
-Linux       ████████████████░░░░  80%
-Web / JS    ████████████████░░░░  80%
-Security    ███████████████░░░░░  75%
-TensorFlow  ██████████████░░░░░░  70%
-Docker      ██████████████░░░░░░  70%
 ```
 
 </details>
@@ -128,71 +143,25 @@ Never fade away from the source code.
 
 ---
 
-## 🛰️ `> ls ~/builds` — live demos
+## ⚡ `NIGHT_CITY / neural_link.py`
 
-> ### ★ [TEƎN](https://www.te3n.life/pl) — `live product`
-> Decoding the digital world for teens, parents and teachers: slang decoder, training for spotting fakes & AI personas, expert support.
-> **[→ te3n.life](https://www.te3n.life/pl)**
+```python
+class Netrunner:
+    role = "AI Engineer"
+    location = "Night City"
+    passion = ["AI", "ML", "Neural Networks"]
 
-| | build | what it does | |
-|:-:|---|---|:-:|
-| 💉 | **[Prompt Injection Arena](https://darkoes.github.io/prompt-injection-arena/)** | Eight simulated AI guardians — override, jailbreak, prompt leak, filter evasion, indirect injection | `ai` `cyber` |
-| 🎮 | **[Breach Protocol](https://darkoes.github.io/breach-protocol/)** | Cyberpunk hacking minigame — code matrix, buffer, daemons, trace timer | `web` `cyber` |
-| 🧊 | **[ICE Password Analyzer](https://darkoes.github.io/ice-password-analyzer/)** | Offline password strength: entropy, crack times, attack patterns | `cyber` |
-| 🎣 | **[Phishing URL Scanner](https://darkoes.github.io/phishing-url-scanner/)** | Lookalike domains, homoglyphs, `@` trick, risky TLDs — risk score | `cyber` |
-| 🧠 | **[Neural Net Playground](https://darkoes.github.io/neural-net-playground/)** | Live-training neural net, backprop + Adam from scratch | `ai` `ml` |
+    def rewrite_fate(self):
+        david.alive = True
+        rebecca.alive = True
+        lucy.happy = True
+        adam_smasher.terminate()
+        return "Never Fade Away 🌙"
 
----
 
-## 🧠 `> cyberware --installed`
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=FCEE0A" />
-  <img src="https://img.shields.io/badge/PyTorch-0d0d0d?style=for-the-badge&logo=pytorch&logoColor=FCEE0A" />
-  <img src="https://img.shields.io/badge/TensorFlow-0d0d0d?style=for-the-badge&logo=tensorflow&logoColor=FCEE0A" />
-  <img src="https://img.shields.io/badge/scikit--learn-0d0d0d?style=for-the-badge&logo=scikitlearn&logoColor=FCEE0A" />
-  <img src="https://img.shields.io/badge/HuggingFace-0d0d0d?style=for-the-badge&logo=huggingface&logoColor=FCEE0A" />
-  <img src="https://img.shields.io/badge/Docker-0d0d0d?style=for-the-badge&logo=docker&logoColor=FCEE0A" />
-  <img src="https://img.shields.io/badge/Linux-0d0d0d?style=for-the-badge&logo=linux&logoColor=FCEE0A" />
-  <img src="https://img.shields.io/badge/Git-0d0d0d?style=for-the-badge&logo=git&logoColor=FCEE0A" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/OWASP-0d0d0d?style=for-the-badge&logo=owasp&logoColor=FF2A6D" />
-  <img src="https://img.shields.io/badge/Kali%20Linux-0d0d0d?style=for-the-badge&logo=kalilinux&logoColor=FF2A6D" />
-  <img src="https://img.shields.io/badge/Wireshark-0d0d0d?style=for-the-badge&logo=wireshark&logoColor=FF2A6D" />
-  <img src="https://img.shields.io/badge/HTML5-0d0d0d?style=for-the-badge&logo=html5&logoColor=00F0FF" />
-  <img src="https://img.shields.io/badge/CSS3-0d0d0d?style=for-the-badge&logo=css&logoColor=00F0FF" />
-  <img src="https://img.shields.io/badge/JavaScript-0d0d0d?style=for-the-badge&logo=javascript&logoColor=00F0FF" />
-</p>
-
----
-
-## 🌙 `> cat /var/log/edgerunners.log`
-
-```diff
-+ David.alive   = True
-+ Rebecca.alive = True
-+ Lucy.happy    = True
-- adam_smasher  = TERMINATED
-! WARNING: chrome overload detected... ignoring
+if __name__ == "__main__":
+    print(Netrunner().rewrite_fate())
 ```
-
-<details>
-<summary>🔒 <code>[ ENCRYPTED SHARD // CLICK TO DECRYPT ]</code></summary>
-
-<br>
-
-```
-> decrypting shard... ██████████ 100%
-
-  "I wanna go to the moon."
-
-  > destination: MOON
-  > passengers:  2
-  > status:      NEVER FADE AWAY 🌙
-```
-
-</details>
 
 ---
 
