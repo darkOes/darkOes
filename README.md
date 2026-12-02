@@ -53,6 +53,7 @@ Right now: AI that keeps young people safe online — turning data into possibil
 | | build | what it does | |
 |:-:|---|---|:-:|
 | 👻 | **[GHOST](https://darkoes.github.io/ghost/)** | A GPT trained from scratch — 819k parameters, PyTorch on CPU, int8 weights, runs in the browser with live attention | `ai` `ml` |
+| 🌃 | **[Night Flight](https://darkoes.github.io/night-flight/)** | An endless neon city in one HTML file — race it or roam it: fly, land, walk, deliveries, gate races, hidden terminals. WebGL2, no libraries | `web` `game` |
 | 💉 | **[Prompt Injection Arena](https://darkoes.github.io/prompt-injection-arena/)** | Eight simulated AI guardians — override, jailbreak, prompt leak, filter evasion, indirect injection | `ai` `cyber` |
 | 🎮 | **[Breach Protocol](https://darkoes.github.io/breach-protocol/)** | Cyberpunk hacking minigame — code matrix, buffer, daemons, trace timer | `web` `cyber` |
 | 🧊 | **[ICE Password Analyzer](https://darkoes.github.io/ice-password-analyzer/)** | Offline password strength: entropy, crack times, attack patterns | `cyber` |
@@ -66,6 +67,7 @@ Right now: AI that keeps young people safe online — turning data into possibil
 | what | where you can see it |
 |---|---|
 | Transformers — training a GPT in PyTorch, quantisation, inference written by hand in JS | [GHOST](https://darkoes.github.io/ghost/) · [training code](https://github.com/darkOes/darkOes.github.io/tree/main/ghost/train) |
+| Real-time 3D — hand-written WebGL2 shaders, procedural city, instancing | [Night Flight](https://darkoes.github.io/night-flight/) |
 | Neural nets from scratch — backprop, Adam, live training | [Neural Net Playground](https://darkoes.github.io/neural-net-playground/) |
 | LLM security — prompt injection, jailbreaks, filter evasion | [Prompt Injection Arena](https://darkoes.github.io/prompt-injection-arena/) |
 | Security heuristics — phishing links, password entropy and crack times | [Phishing URL Scanner](https://darkoes.github.io/phishing-url-scanner/) · [ICE Password Analyzer](https://darkoes.github.io/ice-password-analyzer/) |
