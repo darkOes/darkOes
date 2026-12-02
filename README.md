@@ -15,6 +15,14 @@
 </p>
 
 <p align="center">
+  <a href="https://darkoes.github.io/moon-ascii/">
+    <img src="./assets/moon-ascii.gif" width="100%" alt="A flight to the moon drawn entirely in ASCII characters: launch out of a neon city, flight through the stars, two figures on the lunar horizon" />
+  </a>
+  <br />
+  <sub>every frame is text · rendered by <a href="https://darkoes.github.io/moon-ascii/">my own ASCII renderer</a> · click to watch it live</sub>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=900&color=FCEE0A&center=true&vCenter=true&width=700&lines=%5B+NEURAL+LINK+ESTABLISHED+%2F%2F+WELCOME+TO+NIGHT+CITY+%5D;%3E+booting+cyberdeck...;%3E+loading+neural_link.py...;%3E+Building+neural+networks.+Debugging+reality.;%3E+Never+Fade+Away+%F0%9F%8C%99" />
 </p>
 
